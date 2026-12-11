@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Production build
+dist/
+dist-ssr/
+
+# Local & Editor
+.env
+.env.local
+.DS_Store
+*.local
+*.log
+*.tsbuildinfo
+.vscode/*
+!.vscode/extensions.json
